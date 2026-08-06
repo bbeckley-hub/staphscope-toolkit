@@ -1,0 +1,8 @@
+input_dir: ~/Staphscope_final_report/STAPHSCOPE_ULTIMATE_GENE_CENTRIC_REPORTS
+output_dir: my_itol_output
+top_st: 15
+top_spa: 10
+n_top: 12
+custom_amr: "mecA,blaZ,ermA,ermC,tet(M),tet(K),aac(6')-Ie/aph(2'')-Ia"
+skip_vir: true
+skip_plasmid: true

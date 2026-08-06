@@ -1,0 +1,508 @@
+Pattern_Type,MLST,Count,Combination,Samples,Sample,spa_Type,SCCmec_Type,agr_Type,Critical_AMR_Genes,Critical_Virulence_Genes
+MLST_Distribution,ST5,81.0,,,,,,,,
+MLST_Distribution,ST254,3.0,,,,,,,,
+MLST_Distribution,ST1,7.0,,,,,,,,
+MLST_Distribution,ST36,10.0,,,,,,,,
+MLST_Distribution,ST250,1.0,,,,,,,,
+MLST_Distribution,ST239,9.0,,,,,,,,
+MLST_Distribution,ST1159,1.0,,,,,,,,
+MLST_Distribution,ST4618,1.0,,,,,,,,
+MLST_Distribution,ST72,2.0,,,,,,,,
+MLST_Distribution,ST30,19.0,,,,,,,,
+MLST_Distribution,ST42,1.0,,,,,,,,
+MLST_Distribution,ST145,1.0,,,,,,,,
+MLST_Distribution,ST10,1.0,,,,,,,,
+MLST_Distribution,ST431,1.0,,,,,,,,
+MLST_Distribution,ST34,2.0,,,,,,,,
+MLST_Distribution,ST8,30.0,,,,,,,,
+MLST_Distribution,ST1892,1.0,,,,,,,,
+MLST_Distribution,ST105,40.0,,,,,,,,
+MLST_Distribution,ST923,1.0,,,,,,,,
+MLST_Distribution,ST700,1.0,,,,,,,,
+MLST_Distribution,ST2490,1.0,,,,,,,,
+MLST_Distribution,ST25,2.0,,,,,,,,
+MLST_Distribution,ST133,1.0,,,,,,,,
+MLST_Distribution,ST22,3.0,,,,,,,,
+MLST_Distribution,Not typed,7.0,,,,,,,,
+MLST_Distribution,ST707,1.0,,,,,,,,
+MLST_Distribution,ST7893,1.0,,,,,,,,
+MLST_Distribution,ST4166,4.0,,,,,,,,
+MLST_Distribution,ST7892,1.0,,,,,,,,
+MLST_Distribution,ST59,2.0,,,,,,,,
+MLST_Distribution,ST425,1.0,,,,,,,,
+MLST_Distribution,ST80,2.0,,,,,,,,
+MLST_Distribution,ST8037,1.0,,,,,,,,
+MLST_Distribution,ST398,4.0,,,,,,,,
+MLST_Distribution,ST109,1.0,,,,,,,,
+MLST_Distribution,ST188,2.0,,,,,,,,
+MLST_Distribution,ST372,1.0,,,,,,,,
+MLST_Distribution,ST395,1.0,,,,,,,,
+MLST_Distribution,ST507,1.0,,,,,,,,
+MLST_Distribution,ST45,3.0,,,,,,,,
+MLST_Distribution,ST49,1.0,,,,,,,,
+MLST_Distribution,ST1447,1.0,,,,,,,,
+MLST_Distribution,ST88,1.0,,,,,,,,
+MLST_Distribution,ST7895,1.0,,,,,,,,
+MLST_Distribution,ST1356,1.0,,,,,,,,
+MLST_Distribution,ST4803,2.0,,,,,,,,
+MLST_Distribution,ST346,2.0,,,,,,,,
+MLST_Distribution,ST664,1.0,,,,,,,,
+MLST_Distribution,ST609,7.0,,,,,,,,
+MLST_Distribution,ST634,1.0,,,,,,,,
+MLST_Distribution,ST15,1.0,,,,,,,,
+MLST_Distribution,ST772,6.0,,,,,,,,
+MLST_Distribution,ST7894,1.0,,,,,,,,
+MLST_Distribution,ST5510,1.0,,,,,,,,
+MLST_Distribution,ST243,1.0,,,,,,,,
+MLST_Distribution,ST371,1.0,,,,,,,,
+MLST_Distribution,ST231,3.0,,,,,,,,
+MLST_Distribution,ST85,1.0,,,,,,,,
+MLST_Distribution,ST115,1.0,,,,,,,,
+MLST_Distribution,ST1692,1.0,,,,,,,,
+MLST_Distribution,ST764,1.0,,,,,,,,
+MLST_Distribution,ST1178,1.0,,,,,,,,
+MLST_Distribution,ST97,1.0,,,,,,,,
+MLST_Distribution,ST12,1.0,,,,,,,,
+MLST_Distribution,ST1066,1.0,,,,,,,,
+MLST_Distribution,ST248,2.0,,,,,,,,
+MLST_Distribution,ST180,1.0,,,,,,,,
+MLST_Distribution,ST1591,1.0,,,,,,,,
+MLST_Distribution,ST179,1.0,,,,,,,,
+MLST_Distribution,ST496,1.0,,,,,,,,
+MLST_Distribution,ST3312,1.0,,,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,42.0,ST5 - t002 - SCCmec_type_II(2A),GCA_000009665.1;GCA_000010445.1;GCA_000174455.1;GCA_000174495.1;GCA_000174515.1;GCA_000174595.1;GCA_000174615.1;GCA_000174635.1;GCA_000175495.1;GCA_000180095.1;GCA_000193875.2;GCA_000248475.2;GCA_000248515.2;GCA_000248615.2;GCA_000248635.2;GCA_000248695.2;GCA_000248755.2;GCA_000262955.1;GCA_000359985.1;GCA_000360245.1;GCA_000360285.1;GCA_000360325.1;GCA_000360385.1;GCA_000360405.1;GCA_000360445.1;GCA_000360565.1;GCA_000360705.1;GCA_000360805.1;GCA_000360865.1;GCA_000360925.1;GCA_000360985.1;GCA_000361025.1;GCA_000361065.1;GCA_000361245.1;GCA_000361325.1;GCA_000361365.1;GCA_000361405.1;GCA_000361605.1;GCA_000361665.1;GCA_000361805.1;GCA_000361825.1;GCA_000361845.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,3.0,ST1 - t128 - SCCmec_type_IV(2B),GCA_000011265.1;GCA_000149015.1;GCA_000248655.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,7.0,ST36 - t018 - SCCmec_type_II(2A),GCA_000011505.1;GCA_000163575.1;GCA_000248555.3;GCA_000248595.2;GCA_000248735.2;GCA_000248895.2;GCA_000248955.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST250 - t008 - SCCmec_type_I(1B),GCA_000012045.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST239 - 15-12-xx-16-02-25-17-24 - SCCmec_type_III(3A),GCA_000146385.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST4618 - t019 - SCCmec_type_IV(2B),GCA_000159535.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST30 - t019 - SCCmec_type_IV(2B),GCA_000162715.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST30 - t018 - SCCmec_type_IV(2B),GCA_000162735.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST30 - t021 - SCCmec_type_IV(2B),GCA_000163335.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,4.0,ST239 - t037 - SCCmec_type_III(3A),GCA_000172855.1;GCA_000259995.1;GCA_000260015.1;GCA_000313005.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t008 - SCCmec_type_II(2A),GCA_000174475.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,9.0,ST8 - t008 - SCCmec_type_IV(2B),GCA_000174955.1;GCA_000177995.1;GCA_000193855.2;GCA_000247335.2;GCA_000359785.1;GCA_000359845.1;GCA_000359865.1;GCA_000359905.1;GCA_000361445.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t2658 - SCCmec_type_IV(2B),GCA_000175475.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - No_spa_type_detected - SCCmec_type_IV(2B),GCA_000176195.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,28.0,ST105 - t002 - SCCmec_type_II(2A),GCA_000178015.1;GCA_000178035.1;GCA_000248995.2;GCA_000359945.1;GCA_000359965.1;GCA_000360025.1;GCA_000360065.1;GCA_000360105.1;GCA_000360145.1;GCA_000360165.1;GCA_000360205.1;GCA_000360225.1;GCA_000360265.1;GCA_000360345.1;GCA_000360585.1;GCA_000360605.1;GCA_000360685.1;GCA_000360825.1;GCA_000361005.1;GCA_000361105.1;GCA_000361305.1;GCA_000361425.1;GCA_000361505.1;GCA_000361565.1;GCA_000361645.1;GCA_000361725.1;GCA_000361905.1;GCA_000361945.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST5 - t002 - SCCmec_type_IV(2B),GCA_000180395.1;GCA_000248715.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST923 - t1635 - SCCmec_type_IV(2B),GCA_000187145.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t024 - SCCmec_type_IV(2B),GCA_000187165.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,3.0,ST239 - t030 - SCCmec_type_III(3A),GCA_000204665.1;GCA_000208695.1;GCA_000313595.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST59 - t437 - SCCmec_type_V(5C2&5),GCA_000237125.3;GCA_000308895.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST80 - t044 - SCCmec_type_IV(2B),GCA_000239235.1;GCA_000242575.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST507 - t064 - SCCmec_type_IV(2B),GCA_000239675.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST88 - t786 - SCCmec_type_IV(2B),GCA_000245595.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - 11-19-12-xx-17-34-24-34-22-25 - SCCmec_type_IV(2B),GCA_000247255.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t2302 - SCCmec_type_II(2A),GCA_000247275.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST7895 - t2168 - SCCmec_type_II(2A),GCA_000247295.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST1356 - t2453 - SCCmec_type_IV(2B),GCA_000247315.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST22 - 07-23-13-23-31-xx-17-25-16-17-25-16-28 - SCCmec_type_IV(2B),GCA_000247375.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST4803 - t008 - SCCmec_type_IV(2B),GCA_000247395.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST8 - t064 - SCCmec_type_IV(2B),GCA_000248495.2;GCA_000360045.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST346 - t018 - SCCmec_type_II(2A),GCA_000248535.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST36 - t17416 - SCCmec_type_II(2A),GCA_000248575.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t064 - SCCmec_type_II(2A),GCA_000248675.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST36 - t1239 - SCCmec_type_II(2A),GCA_000248775.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t17383 - SCCmec_type_IV(2B),GCA_000248795.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST664 - t064 - SCCmec_type_IV(2B),GCA_000248815.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,4.0,ST609 - t064 - SCCmec_type_IV(2B),GCA_000248835.2;GCA_000360465.1;GCA_000360725.1;GCA_000361705.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST346 - t268 - SCCmec_type_II(2A),GCA_000248875.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST45 - t040 - SCCmec_type_IV(2B),GCA_000248915.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST634 - t002 - SCCmec_type_IV(2B),GCA_000248935.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - t334 - SCCmec_type_II(2A),GCA_000248975.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST1 - t175 - SCCmec_type_IV(2B),GCA_000249015.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST4166 - t502 - SCCmec_type_II(2A),GCA_000257985.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,Not typed - t008 - SCCmec_type_IV(2B),GCA_000258475.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST772 - t10629 - SCCmec_type_V(5C2),GCA_000259715.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,Not typed - t216 - SCCmec_type_IV(2B),GCA_000260035.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST7894 - t037 - SCCmec_type_III(3A),GCA_000260055.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST371 - t062 - SCCmec_type_II(2A),GCA_000262815.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t2168 - SCCmec_type_II(2A),GCA_000262835.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t2168 - SCCmec_type_IV(2B),GCA_000262855.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST4166 - 17-12-17-16 - SCCmec_type_II(2A),GCA_000262875.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST231 - 17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000262895.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST85 - t062 - SCCmec_type_VIII(4A),GCA_000262915.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST231 - t002 - SCCmec_type_II(2A),GCA_000262935.1;GCA_000361185.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 373-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000262975.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 17-34-17-xx-17-12-17-16 - SCCmec_type_II(2A),GCA_000262995.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t509 - SCCmec_type_II(2A),GCA_000263015.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 17-34-17-282-xx-17-12-17-16 - SCCmec_type_II(2A),GCA_000263035.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST1692 - t16900 - SCCmec_type_V(5C2&5),GCA_000280745.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST22 - t1041 - SCCmec_type_IV(2B),GCA_000284535.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST4803 - t1767 - SCCmec_type_IV(2B),GCA_000284895.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t5756 - SCCmec_type_I(1B),GCA_000294385.2,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST398 - t034 - SCCmec_type_V(5C2),GCA_000296595.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,Not typed - t019 - SCCmec_type_IV(2B),GCA_000307695.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST764 - t002 - SCCmec_type_II(2A),GCA_000308915.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,Not typed - 24 - SCCmec_type_III(3A),GCA_000312965.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST239 - t421 - SCCmec_type_III(3A),GCA_000312985.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST1178 - 20-17-12-16 - SCCmec_type_IV(2B),GCA_000313025.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST772 - 07-21-17-34-33-34 - SCCmec_type_V(5C2),GCA_000336275.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST772 - t3387 - SCCmec_type_V(5C2),GCA_000336295.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST772 - t3596 - SCCmec_type_V(5C2),GCA_000336315.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST772 - t657 - SCCmec_type_V(5C2),GCA_000336335.1;GCA_000336595.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,3.0,ST8 - t622 - SCCmec_type_IV(2B),GCA_000359665.1;GCA_000359765.1;GCA_000359825.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST8 - 11-19-12-21-17-34-xx-25 - SCCmec_type_IV(2B),GCA_000359885.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST248 - t002 - SCCmec_type_II(2A),GCA_000360005.1;GCA_000360645.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-34-17-34-17-13-17-16 - SCCmec_type_II(2A),GCA_000360085.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,3.0,ST5 - t895 - SCCmec_type_II(2A),GCA_000360125.1;GCA_000360505.1;GCA_000360785.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-17-12-17-34-17-12-17-16 - SCCmec_type_II(2A),GCA_000360185.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t062 - SCCmec_type_II(2A),GCA_000360305.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-12-17-20-17-12-17-xx-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000360365.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-xx-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000360425.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-xx-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000360485.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST180 - t3794 - SCCmec_type_II(2A),GCA_000360545.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST5 - 26-23-17-34-17-20-17-12-17-20-17-12-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000360625.1;GCA_000361545.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-34-17-13-17-34-17-12-17-16 - SCCmec_type_II(2A),GCA_000360665.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - t2358 - SCCmec_type_II(2A),GCA_000360745.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 17-16 - SCCmec_type_II(2A),GCA_000360765.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST609 - 11-19-12-05-17-34-17-34-24-34-22-25 - SCCmec_type_IV(2B),GCA_000360845.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - t5607 - SCCmec_type_II(2A),GCA_000360885.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,3.0,ST5 - t2358 - SCCmec_type_II(2A),GCA_000360905.1;GCA_000361145.1;GCA_000361925.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-17-20-17-12-17-xx-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000360945.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t5607 - SCCmec_type_II(2A),GCA_000360965.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST609 - 11-19-12-05-17-34-24-34-17-34 - SCCmec_type_IV(2B),GCA_000361125.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-17-20-17-34-17-20-17-12-17-20-17-20-17-16 - SCCmec_type_II(2A),GCA_000361165.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-xx-17-16 - SCCmec_type_II(2A),GCA_000361225.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST609 - t451 - SCCmec_type_IV(2B),GCA_000361265.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST496 - t2302 - SCCmec_type_II(2A),GCA_000361285.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST36 - 15-12-16-02-xx-24 - SCCmec_type_II(2A),GCA_000361385.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-xx-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000361465.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-34-17-375-17-34-17-16 - SCCmec_type_II(2A),GCA_000361485.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t1340 - SCCmec_type_II(2A),GCA_000361525.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-34-23-17-34-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000361585.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-34-17-20-17-xx-17-12-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000361625.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - 26-23-17-xx-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000361685.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,2.0,ST105 - t688 - SCCmec_type_II(2A),GCA_000361745.1;GCA_000361785.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - t10422 - SCCmec_type_II(2A),GCA_000361765.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST105 - 26-23-17-20-17-21-17-12-17-16 - SCCmec_type_II(2A),GCA_000361865.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST3312 - 26-23-17-xx-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A),GCA_000361885.1,,,,,,
+Triple_Typing_(ST_spa_SCCmec),,1.0,ST5 - t045 - SCCmec_type_II(2A),GCA_000361965.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,42.0,ST5 - t002 - SCCmec_type_II(2A) - II,GCA_000009665.1;GCA_000010445.1;GCA_000174455.1;GCA_000174495.1;GCA_000174515.1;GCA_000174595.1;GCA_000174615.1;GCA_000174635.1;GCA_000175495.1;GCA_000180095.1;GCA_000193875.2;GCA_000248475.2;GCA_000248515.2;GCA_000248615.2;GCA_000248635.2;GCA_000248695.2;GCA_000248755.2;GCA_000262955.1;GCA_000359985.1;GCA_000360245.1;GCA_000360285.1;GCA_000360325.1;GCA_000360385.1;GCA_000360405.1;GCA_000360445.1;GCA_000360565.1;GCA_000360705.1;GCA_000360805.1;GCA_000360865.1;GCA_000360925.1;GCA_000360985.1;GCA_000361025.1;GCA_000361065.1;GCA_000361245.1;GCA_000361325.1;GCA_000361365.1;GCA_000361405.1;GCA_000361605.1;GCA_000361665.1;GCA_000361805.1;GCA_000361825.1;GCA_000361845.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,3.0,ST1 - t128 - SCCmec_type_IV(2B) - III,GCA_000011265.1;GCA_000149015.1;GCA_000248655.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,7.0,ST36 - t018 - SCCmec_type_II(2A) - III,GCA_000011505.1;GCA_000163575.1;GCA_000248555.3;GCA_000248595.2;GCA_000248735.2;GCA_000248895.2;GCA_000248955.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST250 - t008 - SCCmec_type_I(1B) - I,GCA_000012045.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST239 - 15-12-xx-16-02-25-17-24 - SCCmec_type_III(3A) - I,GCA_000146385.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST4618 - t019 - SCCmec_type_IV(2B) - III,GCA_000159535.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST30 - t019 - SCCmec_type_IV(2B) - III,GCA_000162715.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST30 - t018 - SCCmec_type_IV(2B) - III,GCA_000162735.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST30 - t021 - SCCmec_type_IV(2B) - III,GCA_000163335.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,4.0,ST239 - t037 - SCCmec_type_III(3A) - I,GCA_000172855.1;GCA_000259995.1;GCA_000260015.1;GCA_000313005.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t008 - SCCmec_type_II(2A) - I,GCA_000174475.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,9.0,ST8 - t008 - SCCmec_type_IV(2B) - I,GCA_000174955.1;GCA_000177995.1;GCA_000193855.2;GCA_000247335.2;GCA_000359785.1;GCA_000359845.1;GCA_000359865.1;GCA_000359905.1;GCA_000361445.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t2658 - SCCmec_type_IV(2B) - I,GCA_000175475.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - No_spa_type_detected - SCCmec_type_IV(2B) - II,GCA_000176195.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,28.0,ST105 - t002 - SCCmec_type_II(2A) - II,GCA_000178015.1;GCA_000178035.1;GCA_000248995.2;GCA_000359945.1;GCA_000359965.1;GCA_000360025.1;GCA_000360065.1;GCA_000360105.1;GCA_000360145.1;GCA_000360165.1;GCA_000360205.1;GCA_000360225.1;GCA_000360265.1;GCA_000360345.1;GCA_000360585.1;GCA_000360605.1;GCA_000360685.1;GCA_000360825.1;GCA_000361005.1;GCA_000361105.1;GCA_000361305.1;GCA_000361425.1;GCA_000361505.1;GCA_000361565.1;GCA_000361645.1;GCA_000361725.1;GCA_000361905.1;GCA_000361945.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST5 - t002 - SCCmec_type_IV(2B) - II,GCA_000180395.1;GCA_000248715.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST923 - t1635 - SCCmec_type_IV(2B) - I,GCA_000187145.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t024 - SCCmec_type_IV(2B) - I,GCA_000187165.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,3.0,ST239 - t030 - SCCmec_type_III(3A) - I,GCA_000204665.1;GCA_000208695.1;GCA_000313595.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST59 - t437 - SCCmec_type_V(5C2&5) - I,GCA_000237125.3;GCA_000308895.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST80 - t044 - SCCmec_type_IV(2B) - III,GCA_000239235.1;GCA_000242575.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST507 - t064 - SCCmec_type_IV(2B) - I,GCA_000239675.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST88 - t786 - SCCmec_type_IV(2B) - III,GCA_000245595.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - 11-19-12-xx-17-34-24-34-22-25 - SCCmec_type_IV(2B) - I,GCA_000247255.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t2302 - SCCmec_type_II(2A) - II,GCA_000247275.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST7895 - t2168 - SCCmec_type_II(2A) - II,GCA_000247295.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST1356 - t2453 - SCCmec_type_IV(2B) - I,GCA_000247315.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST22 - 07-23-13-23-31-xx-17-25-16-17-25-16-28 - SCCmec_type_IV(2B) - I,GCA_000247375.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST4803 - t008 - SCCmec_type_IV(2B) - I,GCA_000247395.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST8 - t064 - SCCmec_type_IV(2B) - I,GCA_000248495.2;GCA_000360045.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST346 - t018 - SCCmec_type_II(2A) - III,GCA_000248535.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST36 - t17416 - SCCmec_type_II(2A) - III,GCA_000248575.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t064 - SCCmec_type_II(2A) - I,GCA_000248675.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST36 - t1239 - SCCmec_type_II(2A) - III,GCA_000248775.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t17383 - SCCmec_type_IV(2B) - I,GCA_000248795.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST664 - t064 - SCCmec_type_IV(2B) - I,GCA_000248815.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,4.0,ST609 - t064 - SCCmec_type_IV(2B) - I,GCA_000248835.2;GCA_000360465.1;GCA_000360725.1;GCA_000361705.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST346 - t268 - SCCmec_type_II(2A) - III,GCA_000248875.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST45 - t040 - SCCmec_type_IV(2B) - I,GCA_000248915.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST634 - t002 - SCCmec_type_IV(2B) - II,GCA_000248935.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - t334 - SCCmec_type_II(2A) - I,GCA_000248975.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST1 - t175 - SCCmec_type_IV(2B) - III,GCA_000249015.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST4166 - t502 - SCCmec_type_II(2A) - II,GCA_000257985.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,Not typed - t008 - SCCmec_type_IV(2B) - I,GCA_000258475.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST772 - t10629 - SCCmec_type_V(5C2) - II,GCA_000259715.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,Not typed - t216 - SCCmec_type_IV(2B) - I,GCA_000260035.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST7894 - t037 - SCCmec_type_III(3A) - I,GCA_000260055.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST371 - t062 - SCCmec_type_II(2A) - II,GCA_000262815.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t2168 - SCCmec_type_II(2A) - II,GCA_000262835.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t2168 - SCCmec_type_IV(2B) - II,GCA_000262855.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST4166 - 17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000262875.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST231 - 17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000262895.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST85 - t062 - SCCmec_type_VIII(4A) - II,GCA_000262915.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST231 - t002 - SCCmec_type_II(2A) - II,GCA_000262935.1;GCA_000361185.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 373-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000262975.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 17-34-17-xx-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000262995.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t509 - SCCmec_type_II(2A) - II,GCA_000263015.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 17-34-17-282-xx-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000263035.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST1692 - t16900 - SCCmec_type_V(5C2&5) - I,GCA_000280745.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST22 - t1041 - SCCmec_type_IV(2B) - I,GCA_000284535.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST4803 - t1767 - SCCmec_type_IV(2B) - I,GCA_000284895.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t5756 - SCCmec_type_I(1B) - II,GCA_000294385.2,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST398 - t034 - SCCmec_type_V(5C2) - I,GCA_000296595.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,Not typed - t019 - SCCmec_type_IV(2B) - III,GCA_000307695.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST764 - t002 - SCCmec_type_II(2A) - II,GCA_000308915.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,Not typed - 24 - SCCmec_type_III(3A) - I,GCA_000312965.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST239 - t421 - SCCmec_type_III(3A) - I,GCA_000312985.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST1178 - 20-17-12-16 - SCCmec_type_IV(2B) - II,GCA_000313025.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST772 - 07-21-17-34-33-34 - SCCmec_type_V(5C2) - II,GCA_000336275.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST772 - t3387 - SCCmec_type_V(5C2) - II,GCA_000336295.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST772 - t3596 - SCCmec_type_V(5C2) - II,GCA_000336315.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST772 - t657 - SCCmec_type_V(5C2) - II,GCA_000336335.1;GCA_000336595.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,3.0,ST8 - t622 - SCCmec_type_IV(2B) - I,GCA_000359665.1;GCA_000359765.1;GCA_000359825.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST8 - 11-19-12-21-17-34-xx-25 - SCCmec_type_IV(2B) - I,GCA_000359885.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST248 - t002 - SCCmec_type_II(2A) - II,GCA_000360005.1;GCA_000360645.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-34-17-34-17-13-17-16 - SCCmec_type_II(2A) - II,GCA_000360085.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,3.0,ST5 - t895 - SCCmec_type_II(2A) - II,GCA_000360125.1;GCA_000360505.1;GCA_000360785.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-17-12-17-34-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360185.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t062 - SCCmec_type_II(2A) - II,GCA_000360305.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-12-17-20-17-12-17-xx-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360365.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-xx-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360425.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-xx-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360485.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST180 - t3794 - SCCmec_type_II(2A) - II,GCA_000360545.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST5 - 26-23-17-34-17-20-17-12-17-20-17-12-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360625.1;GCA_000361545.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-34-17-13-17-34-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360665.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - t2358 - SCCmec_type_II(2A) - II,GCA_000360745.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 17-16 - SCCmec_type_II(2A) - II,GCA_000360765.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST609 - 11-19-12-05-17-34-17-34-24-34-22-25 - SCCmec_type_IV(2B) - I,GCA_000360845.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - t5607 - SCCmec_type_II(2A) - II,GCA_000360885.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,3.0,ST5 - t2358 - SCCmec_type_II(2A) - II,GCA_000360905.1;GCA_000361145.1;GCA_000361925.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-17-20-17-12-17-xx-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000360945.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t5607 - SCCmec_type_II(2A) - II,GCA_000360965.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST609 - 11-19-12-05-17-34-24-34-17-34 - SCCmec_type_IV(2B) - I,GCA_000361125.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-17-20-17-34-17-20-17-12-17-20-17-20-17-16 - SCCmec_type_II(2A) - II,GCA_000361165.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-xx-17-16 - SCCmec_type_II(2A) - II,GCA_000361225.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST609 - t451 - SCCmec_type_IV(2B) - I,GCA_000361265.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST496 - t2302 - SCCmec_type_II(2A) - II,GCA_000361285.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST36 - 15-12-16-02-xx-24 - SCCmec_type_II(2A) - III,GCA_000361385.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-xx-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361465.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-34-17-375-17-34-17-16 - SCCmec_type_II(2A) - II,GCA_000361485.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t1340 - SCCmec_type_II(2A) - II,GCA_000361525.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-34-23-17-34-23-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361585.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-34-17-20-17-xx-17-12-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361625.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - 26-23-17-xx-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361685.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,2.0,ST105 - t688 - SCCmec_type_II(2A) - II,GCA_000361745.1;GCA_000361785.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - t10422 - SCCmec_type_II(2A) - II,GCA_000361765.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST105 - 26-23-17-20-17-21-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361865.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST3312 - 26-23-17-xx-17-34-17-20-17-12-17-16 - SCCmec_type_II(2A) - II,GCA_000361885.1,,,,,,
+Four_Way_Typing_(ST_spa_SCCmec_agr),,1.0,ST5 - t045 - SCCmec_type_II(2A) - II,GCA_000361965.1,,,,,,
+High_Risk_Combination,ST5,,,,GCA_000009665.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;sec;sell;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000010445.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;sec;sell;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1,,,,GCA_000011265.1,t128,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;seh;selk;sell;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000011505.1,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST250,,,,GCA_000012045.1,t008,SCCmec_type_I(1B),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000146385.1,15-12-xx-16-02-25-17-24,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1,,,,GCA_000149015.1,t128,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;seh;selk;sell;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST4618,,,,GCA_000159535.2,t019,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST30,,,,GCA_000162715.1,t019,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST30,,,,GCA_000162735.1,t018,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST30,,,,GCA_000163335.1,t021,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000163575.1,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000172855.1,t037,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174455.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000174475.1,t008,SCCmec_type_II(2A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174495.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174515.1,t002,SCCmec_type_II(2A),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174595.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174615.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000174635.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000174955.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000175475.1,t2658,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000175495.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000176195.1,No_spa_type_detected,SCCmec_type_IV(2B),II,mecA,hld;hlgC;hly/hla;sea;hlgA;hlgB;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000177995.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000178015.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000178035.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000180095.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;sec;sell;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000180395.1,t002,SCCmec_type_IV(2B),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST923,,,,GCA_000187145.1,t1635,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000187165.1,t024,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000193855.2,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000193875.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hly/hla;hlgC;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000204665.1,t030,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000208695.1,t030,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST59,,,,GCA_000237125.3,t437,SCCmec_type_V(5C2&5),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST425,,,,GCA_000237265.1,t6300,Not Assigned,II,mecC,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST80,,,,GCA_000239235.1,t044,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;seh;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST507,,,,GCA_000239675.2,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST80,,,,GCA_000242575.2,t044,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;seh;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST88,,,,GCA_000245595.2,t786,SCCmec_type_IV(2B),III,mecA,eta;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000247255.2,11-19-12-xx-17-34-24-34-22-25,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000247275.2,t2302,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST7895,,,,GCA_000247295.2,t2168,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1356,,,,GCA_000247315.2,t2453,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000247335.2,t008,SCCmec_type_IV(2B),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,Not typed,,,,GCA_000247355.2,t121,Not Assigned,I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST22,,,,GCA_000247375.2,07-23-13-23-31-xx-17-25-16-17-25-16-28,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST4803,,,,GCA_000247395.2,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248475.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000248495.2,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248515.2,t002,SCCmec_type_II(2A),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST346,,,,GCA_000248535.2,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248555.3,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248575.2,t17416,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248595.2,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248615.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248635.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1,,,,GCA_000248655.2,t128,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;seh;selk;sell;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000248675.2,t064,SCCmec_type_II(2A),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248695.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248715.2,t002,SCCmec_type_IV(2B),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248735.2,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000248755.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248775.2,t1239,SCCmec_type_II(2A),III,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000248795.2,t17383,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST664,,,,GCA_000248815.2,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000248835.2,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST346,,,,GCA_000248875.2,t268,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248895.2,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST45,,,,GCA_000248915.2,t040,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST634,,,,GCA_000248935.2,t002,SCCmec_type_IV(2B),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000248955.2,t018,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000248975.2,t334,SCCmec_type_II(2A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000248995.2,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1,,,,GCA_000249015.2,t175,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;seh;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST4166,,,,GCA_000257985.1,t502,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,Not typed,,,,GCA_000258475.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000259715.1,t10629,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;sell;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000259995.1,t037,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000260015.1,t037,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,Not typed,,,,GCA_000260035.1,t216,SCCmec_type_IV(2B),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST7894,,,,GCA_000260055.1,t037,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST371,,,,GCA_000262815.1,t062,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000262835.1,t2168,SCCmec_type_II(2A),II,mecA;vanA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000262855.1,t2168,SCCmec_type_IV(2B),II,mecA;vanA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST4166,,,,GCA_000262875.1,17-12-17-16,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST231,,,,GCA_000262895.1,17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST85,,,,GCA_000262915.1,t062,SCCmec_type_VIII(4A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST231,,,,GCA_000262935.1,t002,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000262955.1,t002,SCCmec_type_II(2A),II,mecA;vanA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000262975.1,373-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000262995.2,17-34-17-xx-17-12-17-16,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000263015.1,t509,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000263035.1,17-34-17-282-xx-17-12-17-16,SCCmec_type_II(2A),II,mecA;vanA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1692,,,,GCA_000280745.1,t16900,SCCmec_type_V(5C2&5),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST22,,,,GCA_000284535.1,t1041,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST4803,,,,GCA_000284895.1,t1767,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;sec;sell;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000294385.2,t5756,SCCmec_type_I(1B),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST398,,,,GCA_000296595.1,t034,SCCmec_type_V(5C2),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,Not typed,,,,GCA_000307695.1,t019,SCCmec_type_IV(2B),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST59,,,,GCA_000308895.1,t437,SCCmec_type_V(5C2&5),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST764,,,,GCA_000308915.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;seb;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,Not typed,,,,GCA_000312965.1,24,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000312985.1,t421,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000313005.1,t037,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST1178,,,,GCA_000313025.1,20-17-12-16,SCCmec_type_IV(2B),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST239,,,,GCA_000313595.1,t030,SCCmec_type_III(3A),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000336275.1,07-21-17-34-33-34,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;sell;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000336295.1,t3387,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;sell;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000336315.1,t3596,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000336335.1,t657,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;sell;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST772,,,,GCA_000336595.1,t657,SCCmec_type_V(5C2),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;sea;sec;sell;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359665.1,t622,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359765.1,t622,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359785.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359825.1,t622,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359845.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359865.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359885.1,11-19-12-21-17-34-xx-25,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000359905.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000359945.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000359965.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000359985.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST248,,,,GCA_000360005.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360025.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000360045.1,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360065.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360085.1,26-23-17-34-17-34-17-13-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360105.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360125.1,t895,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360145.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360165.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360185.1,26-23-17-34-17-12-17-34-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360205.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360225.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360245.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360265.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360285.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360305.1,t062,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360325.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360345.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360365.1,26-23-17-12-17-20-17-12-17-xx-17-34-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360385.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360405.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360425.1,26-23-17-34-xx-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360445.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000360465.1,t064,SCCmec_type_IV(2B),I,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360485.1,26-23-17-xx-23-17-34-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360505.1,t895,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST180,,,,GCA_000360545.1,t3794,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360565.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360585.1,t002,SCCmec_type_II(2A),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360605.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360625.1,26-23-17-34-17-20-17-12-17-20-17-12-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST248,,,,GCA_000360645.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360665.1,26-23-17-34-17-13-17-34-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360685.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360705.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000360725.1,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360745.1,t2358,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360765.1,17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360785.1,t895,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360805.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360825.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000360845.1,11-19-12-05-17-34-17-34-24-34-22-25,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360865.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000360885.1,t5607,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360905.1,t2358,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360925.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360945.1,26-23-17-34-17-20-17-12-17-xx-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360965.1,t5607,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000360985.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361005.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361025.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361065.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361105.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000361125.1,11-19-12-05-17-34-24-34-17-34,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361145.1,t2358,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361165.1,26-23-17-34-17-20-17-34-17-20-17-12-17-20-17-20-17-16,SCCmec_type_II(2A),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST231,,,,GCA_000361185.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361225.1,26-23-17-xx-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361245.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000361265.1,t451,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST496,,,,GCA_000361285.1,t2302,SCCmec_type_II(2A),II,mecA,hlb;hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361305.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361325.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361365.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST36,,,,GCA_000361385.1,15-12-16-02-xx-24,SCCmec_type_II(2A),III,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;tsst-1;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361405.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361425.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST8,,,,GCA_000361445.1,t008,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;lukF-PV;lukS-PV;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361465.1,26-23-17-34-xx-23-17-34-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361485.1,26-23-17-34-17-375-17-34-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361505.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361525.1,t1340,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361545.1,26-23-17-34-17-20-17-12-17-20-17-12-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361565.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361585.1,26-23-17-34-23-17-34-23-17-34-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361605.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361625.1,26-23-17-34-17-20-17-xx-17-12-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361645.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361665.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361685.1,26-23-17-xx-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST609,,,,GCA_000361705.1,t064,SCCmec_type_IV(2B),I,mecA,hld;hlgA;hlgB;hlgC;hly/hla;sea;seb;selk;selq;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sek;seq;lukF-PV;lukS-PV;sep;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361725.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361745.1,t688,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361765.1,t10422,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361785.1,t688,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361805.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361825.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361845.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361865.1,26-23-17-20-17-21-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST3312,,,,GCA_000361885.1,26-23-17-xx-17-34-17-20-17-12-17-16,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361905.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361925.1,t2358,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST105,,,,GCA_000361945.1,t002,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
+High_Risk_Combination,ST5,,,,GCA_000361965.1,t045,SCCmec_type_II(2A),II,mecA,hld;hlgA;hlgB;hlgC;hly/hla;selX;sei;sem;seu;sen;seo;sel26;sej;ser;sed;sea;sek;seq;lukF-PV;lukS-PV;sep;seb;sel;seh;selZ;sec2;sec3;sel28;sel27;eta;sec1;see;sel30;sel32;sel31
